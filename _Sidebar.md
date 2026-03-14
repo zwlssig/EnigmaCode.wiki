@@ -2,8 +2,8 @@
 * Descripción
 ---
 # ANALISIS
-* Requerimientos
-* Historias de Usuario
+* [[Requerimientos]]
+* [[Historias de Usuario]]
 
 ---
 # DISEÑO
