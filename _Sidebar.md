@@ -1,10 +1,10 @@
-# GENERALIDADES
-* Descripción
+## GENERALIDADES
+* [[Descripción]]
 ---
-# ANALISIS
+## ANALISIS
 * [[Requerimientos]]
 * [[Historias de Usuario]]
 
 ---
-# DISEÑO
-* EnigmaCode
+## DISEÑO
+* [[EnigmaCode]]
